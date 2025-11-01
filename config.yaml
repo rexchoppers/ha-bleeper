@@ -1,0 +1,20 @@
+name: "HA Bleeper"
+version: "1.0.0"
+slug: "ha_bleeper"
+description: "Paging System for Home Assistant"
+url: "https://github.com/rexchoppers/ha-bleeper"
+arch:
+  - amd64
+  - armv7
+  - aarch64
+startup: application
+boot: auto
+options:
+  message: "Hello from my add-on"
+schema:
+  message: "str?"
+init: false
+map:
+  - config:rw
+ports:
+  8080/tcp: 8080
